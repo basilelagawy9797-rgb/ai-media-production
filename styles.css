@@ -282,42 +282,6 @@ a {
     font-weight: normal;
 }
 
-/* Contact Form */
-.contact-wrapper {
-    max-width: 600px;
-    margin: 0 auto;
-    background-color: #141414;
-    padding: 40px;
-    border-radius: 10px;
-    border: 1px solid rgba(255, 255, 255, 0.05);
-}
-
-.form-group {
-    margin-bottom: 20px;
-}
-
-.form-group label {
-    display: block;
-    margin-bottom: 8px;
-    color: #ccc;
-    font-weight: 600;
-}
-
-.form-group input, .form-group select, .form-group textarea {
-    width: 100%;
-    padding: 12px;
-    background-color: #1f1f1f;
-    border: 1px solid #333;
-    border-radius: 5px;
-    color: #fff;
-    font-family: 'Cairo', sans-serif;
-}
-
-.form-group input:focus, .form-group select:focus, .form-group textarea:focus {
-    outline: none;
-    border-color: #ffd700;
-}
-
 /* Footer */
 footer {
     background-color: #030303;
@@ -339,3 +303,9 @@ footer {
         font-size: 2.2rem;
     }
 }
+
+/* Official AI Media Production brand */
+.logo img { display:block; width:148px; height:58px; object-fit:contain; }
+.footer-logo { display:block; width:150px; height:70px; object-fit:contain; margin:0 auto 14px; }
+.equipment-card .price { margin-bottom:0; }
+@media(max-width:768px){.logo img{width:126px;height:52px;}.nav-links{position:absolute;top:70px;inset-inline:0;background:#0d0d0d;padding:16px 20px;flex-direction:column;gap:12px;}.hero-content{margin-right:0;}.hero{padding-bottom:50px;}.cta-group{flex-wrap:wrap;}}

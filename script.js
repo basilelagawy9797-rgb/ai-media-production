@@ -8,12 +8,3 @@ if (mobileMenu) {
     });
 }
 
-// Contact form submission handling
-const contactForm = document.getElementById('contact-form');
-if (contactForm) {
-    contactForm.addEventListener('submit', (e) => {
-        e.preventDefault();
-        alert('شكراً لتواصلك مع AI Media Production! تم إرسال طلبك بنجاح وسنتواصل معك قريباً.');
-        contactForm.reset();
-    });
-}
